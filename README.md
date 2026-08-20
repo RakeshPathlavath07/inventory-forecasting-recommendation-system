@@ -62,8 +62,7 @@ Evaluated on **7,906 held-out test invoices** using Leave-One-Out basket testing
 
 ```text
 inventory_recommendation/
-│
-├── .claude/                # Core governance files (Mission, Techstacks, Roadmap, README)
+│                # Core governance files (Mission, Techstacks, Roadmap, README)
 ├── data/
 │   ├── raw/                # Preserved raw dataset (online_retail_II.xlsx)
 │   └── processed/          # Cleaned datasets (retail_clean.csv, monthly_product_demand.csv)
@@ -94,10 +93,6 @@ inventory_recommendation/
 ├── app/
 │   └── app.py              # Interactive Streamlit application
 │
-├── reports/
-│   └── final_report.md     # Primary technical report
-│
-├── phase_summaries/        # Formal phase completion logs (phase0.md to phase12.md)
 ├── requirements.txt        # Verified Python package dependencies
 └── README.md               # Project documentation root
 ```
