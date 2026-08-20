@@ -1,0 +1,6 @@
+StockCode,Description,Observations,Raw_ADF_p_value,Raw_Stationary,Diff_ADF_p_value,Diff_Stationary,ACF_Lag1,ACF_Lag11,PACF_Lag1,Visible_Trend,Visible_Seasonality,Recommended_Differencing_d,Phase_5_Notes
+85099B,JUMBO BAG RED WHITE SPOTTY ,24,0.0839,False,0.0,True,-0.064,0.225,-0.067,Moderate Growth,Strong Q4 Holiday Peak,1,Consider d=1 differencing and p=1 AR term in SARIMAX baseline
+21212.0,PACK OF 72 RETRO SPOT CAKE CASES,24,0.2504,False,0.0002,True,0.61,-0.24,0.637,Stable,Strong Q4 Holiday Peak,1,Consider d=1 differencing and p=1 AR term in SARIMAX baseline
+85123A,WHITE HANGING HEART T-LIGHT HOLDER,24,0.0022,True,0.0,True,0.226,-0.127,0.236,Stable,Strong Q4 Holiday Peak,0,Consider d=1 differencing and p=1 AR term in SARIMAX baseline
+22197.0,"POPCORN HOLDER , SMALL ",24,0.4328,False,0.0002,True,0.287,0.031,0.3,Moderate Growth,Strong Q4 Holiday Peak,1,Consider d=1 differencing and p=1 AR term in SARIMAX baseline
+84879.0,ASSORTED COLOUR BIRD ORNAMENT,24,0.0062,True,0.0,True,0.22,0.143,0.23,Moderate Growth,Strong Q4 Holiday Peak,0,Consider d=1 differencing and p=1 AR term in SARIMAX baseline

@@ -1,0 +1,6 @@
+StockCode,Description,ADF_Statistic,p_value,Lags_Used,Observations,Critical_5pct,Is_Stationary_0.05,Conclusion
+85099B,JUMBO BAG RED WHITE SPOTTY ,-2.6456,0.0839,9,14,-3.1042,False,Non-Stationary (Unit Root Likely)
+21212.0,PACK OF 72 RETRO SPOT CAKE CASES,-2.0854,0.2504,0,23,-2.9985,False,Non-Stationary (Unit Root Likely)
+85123A,WHITE HANGING HEART T-LIGHT HOLDER,-3.8815,0.0022,0,23,-2.9985,True,Stationary
+22197.0,"POPCORN HOLDER , SMALL ",-1.6966,0.4328,0,23,-2.9985,False,Non-Stationary (Unit Root Likely)
+84879.0,ASSORTED COLOUR BIRD ORNAMENT,-3.5791,0.0062,0,23,-2.9985,True,Stationary

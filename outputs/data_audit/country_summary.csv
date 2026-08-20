@@ -1,0 +1,44 @@
+Country,Transaction_Count,Unique_Customers,Total_Quantity
+United Kingdom,981330,5411,8692875.0
+EIRE,17866,6,331341.0
+Germany,17624,107,224581.0
+France,14330,96,184952.0
+Netherlands,5140,23,381951.0
+Spain,3811,41,45156.0
+Switzerland,3189,23,52378.0
+Belgium,3123,29,35132.0
+Portugal,2620,25,28058.0
+Australia,1913,15,103706.0
+Channel Islands,1664,14,20473.0
+Italy,1534,17,15309.0
+Norway,1455,13,27110.0
+Sweden,1364,20,87875.0
+Cyprus,1176,11,10688.0
+Finland,1049,15,14317.0
+Austria,938,13,11306.0
+Denmark,817,12,235218.0
+Unspecified,756,8,6716.0
+Greece,663,5,7707.0
+Japan,582,10,31822.0
+Poland,535,6,5644.0
+USA,535,9,3700.0
+United Arab Emirates,500,5,6728.0
+Israel,371,5,5485.0
+Hong Kong,364,1,7075.0
+Singapore,346,1,6987.0
+Malta,299,2,2491.0
+Iceland,253,1,3286.0
+Canada,228,5,3657.0
+Lithuania,189,1,2958.0
+RSA,169,3,1970.0
+Bahrain,126,3,1275.0
+Brazil,94,2,545.0
+Thailand,76,1,2552.0
+Korea,63,2,598.0
+European Community,61,1,497.0
+Lebanon,58,2,457.0
+West Indies,54,1,395.0
+Bermuda,34,1,2798.0
+Nigeria,32,2,56.0
+Czech Republic,30,1,592.0
+Saudi Arabia,10,1,75.0

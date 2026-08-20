@@ -1,0 +1,2 @@
+total_frequent_itemsets,1_itemsets,2_itemsets,3_itemsets,4_itemsets,total_association_rules,1_to_1_rules,mean_confidence,max_confidence,mean_lift,max_lift,min_support_used
+1370,707,549,108,6,1830,1098,0.3634,0.919,9.9769,51.4629,0.01

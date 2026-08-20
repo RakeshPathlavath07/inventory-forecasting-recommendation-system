@@ -1,0 +1,7 @@
+step,issue,rule,rows_before,rows_removed,rows_after,reason
+1,Exact Duplicate Rows,Drop exact 8-column duplicate rows,1067371,34335,1033036,Eliminate redundant transaction entries
+2,Cancelled Invoices,Filter out Invoice starting with C,1033036,19104,1013932,Remove returned orders to isolate positive sales demand
+3,Non-Positive Quantity,Filter Quantity > 0,1013932,3393,1010539,Ensure demand values reflect positive units purchased
+4,Zero and Negative Price,Filter Price > 0,1010539,2626,1007913,"Remove free samples, bad debt adjustments, and zero-price entries"
+5,Administrative StockCodes,Filter out non-merchandise StockCodes,1007913,2792,1005121,"Exclude postage, fees, discounts, and manual adjustments"
+6,Missing Description,Filter Description.notnull(),1005121,0,1005121,Remove transactions lacking product names

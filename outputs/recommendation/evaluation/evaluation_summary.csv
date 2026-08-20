@@ -1,0 +1,8 @@
+metric,value,definition,train_period,evaluation_period
+total_train_invoices,31622.0,Training invoice count (first 80% chronological),2009-12-01 to 2011-08-19,N/A
+total_test_invoices,7906.0,Held-out evaluation invoice count (final 20% chronological),N/A,2011-08-19 to 2011-12-09
+eligible_evaluation_invoices,1867.0,Test invoices with size >= 2 having valid antecedents in training rules,2009-12-01 to 2011-08-19,2011-08-19 to 2011-12-09
+Precision@3,25.09,Percentage of top-3 recommendations matching held-out purchased items,2009-12-01 to 2011-08-19,2011-08-19 to 2011-12-09
+Precision@5,22.47,Percentage of top-5 recommendations matching held-out purchased items,2009-12-01 to 2011-08-19,2011-08-19 to 2011-12-09
+Evaluation_Recommendation_Lift@3,2.54,Ratio of FP-Growth Precision@3 over Popularity Baseline Precision@3,2009-12-01 to 2011-08-19,2011-08-19 to 2011-12-09
+Evaluation_Recommendation_Lift@5,2.48,Ratio of FP-Growth Precision@5 over Popularity Baseline Precision@5,2009-12-01 to 2011-08-19,2011-08-19 to 2011-12-09

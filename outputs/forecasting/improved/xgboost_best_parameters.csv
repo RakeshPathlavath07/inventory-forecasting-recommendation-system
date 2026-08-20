@@ -1,0 +1,6 @@
+StockCode,Description,Best_Params
+85099B,JUMBO BAG RED WHITE SPOTTY ,"n_estimators=30, max_depth=3, lr=0.1"
+21212.0,PACK OF 72 RETRO SPOT CAKE CASES,"n_estimators=30, max_depth=3, lr=0.1"
+85123A,WHITE HANGING HEART T-LIGHT HOLDER,"n_estimators=30, max_depth=3, lr=0.1"
+22197.0,"POPCORN HOLDER , SMALL ","n_estimators=30, max_depth=3, lr=0.1"
+84879.0,ASSORTED COLOUR BIRD ORNAMENT,"n_estimators=30, max_depth=3, lr=0.1"

@@ -1,0 +1,3 @@
+Metric,Model_Value,Popularity_Baseline_Value,Evaluation_Lift,Primary_Metric
+Precision@3,25.09,9.89,2.54,YES (Selected Primary CV Metric)
+Precision@5,22.47,9.06,2.48,NO

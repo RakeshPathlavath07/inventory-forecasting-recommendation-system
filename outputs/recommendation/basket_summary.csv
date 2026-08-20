@@ -1,0 +1,2 @@
+total_baskets,total_unique_products,mean_basket_size,median_basket_size,min_basket_size,max_basket_size,single_item_baskets,single_item_percentage,multi_item_baskets,multi_item_percentage
+39528,4908,25.14,15.0,1,1110,3204,8.11,36324,91.89

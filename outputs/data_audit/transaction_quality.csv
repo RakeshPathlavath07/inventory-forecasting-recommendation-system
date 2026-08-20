@@ -1,0 +1,11 @@
+Anomaly_Category,Count,Percentage
+Total Rows,1067371,100.0
+Cancelled Invoices (C...),19494,1.83
+Negative Quantity,22950,2.15
+Zero Quantity,0,0.0
+Negative Price,5,0.0
+Zero Price,6202,0.58
+Missing Customer ID,243007,22.77
+Missing Description,4382,0.41
+Missing StockCode,0,0.0
+Exact Duplicate Rows,34335,3.22

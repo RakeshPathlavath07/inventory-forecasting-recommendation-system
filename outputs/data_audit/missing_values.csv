@@ -1,0 +1,9 @@
+Column,Dtype_Sheet1,Dtype_Sheet2,Missing_Sheet1,Pct_Sheet1,Missing_Sheet2,Pct_Sheet2,Missing_Combined,Pct_Combined
+Invoice,object,object,0,0.0,0,0.0,0,0.0
+StockCode,object,object,0,0.0,0,0.0,0,0.0
+Description,object,object,2928,0.56,1454,0.27,4382,0.41
+Quantity,int64,int64,0,0.0,0,0.0,0,0.0
+InvoiceDate,datetime64[ns],datetime64[ns],0,0.0,0,0.0,0,0.0
+Price,float64,float64,0,0.0,0,0.0,0,0.0
+Customer ID,float64,float64,107927,20.54,135080,24.93,243007,22.77
+Country,object,object,0,0.0,0,0.0,0,0.0

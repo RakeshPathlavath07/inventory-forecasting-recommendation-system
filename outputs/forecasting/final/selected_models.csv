@@ -1,0 +1,6 @@
+StockCode,Description,Selected_Model,MSE,MAPE,Selection_Reason
+85099B,JUMBO BAG RED WHITE SPOTTY ,PyTorch LSTM,1453534.15,21.74,"PyTorch LSTM achieved the lowest Test MSE (1,453,534.15), outperforming Baseline SARIMAX (3,350,194.83)."
+21212.0,PACK OF 72 RETRO SPOT CAKE CASES,XGBoost,771492.07,30.35,"XGBoost achieved the lowest Test MSE (771,492.07), outperforming Baseline SARIMAX (790,982.10)."
+85123A,WHITE HANGING HEART T-LIGHT HOLDER,Baseline SARIMAX,2132756.99,43.36,Baseline SARIMAX achieved the lowest Test MSE among all models; advanced models overfitted.
+22197.0,"POPCORN HOLDER , SMALL ",Tuned SARIMAX + Exog,6782851.11,65.38,"Tuned SARIMAX + Exog achieved the lowest Test MSE (6,782,851.11), outperforming Baseline SARIMAX (12,513,471.70)."
+84879.0,ASSORTED COLOUR BIRD ORNAMENT,XGBoost,3041873.77,40.37,"XGBoost achieved the lowest Test MSE (3,041,873.77), outperforming Baseline SARIMAX (8,357,584.82)."
